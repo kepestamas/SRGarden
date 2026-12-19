@@ -63,7 +63,7 @@ Each archive is named after the network it covers and contains `.json` files. Se
 > **File naming:** every SRRG file has the same name as its SRLG counterpart, with the `l` replaced by an `r`.
 > For example, `ksrlg_5` → `ksrrg_5`, and `psrlg_uniform_FP` → `psrrg_uniform_FP`.
 
-In each `.json` file, the SRG list is stored under one of the following keys, depending on the simulation type and result type: `srgs`, `psrgs`, `srlgs`, `psrlgs`, `srlg_resilience_xs` (x = 6–14), etc.
+In each `.json` file, the SRG list is stored under one of the following keys, depending on the simulation type and result type: `srgs`, `psrgs`, `srlgs`, `psrlgs`.
 
 > [!NOTE]
 > All other keys only record the parameters used for the run. They are kept for reproducibility and do not contain SRG data.
